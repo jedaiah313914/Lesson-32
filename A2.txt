@@ -1,0 +1,9 @@
+For fun1, the Algorithm goes like this:.
+                (4*5)/2
+So the number of itrations will be 1.
+For fun2, the Algorithm goes like this:.
+                1+2+3+4
+So the number of itrations will be 1+2+3+4.
+For fun3, the Algorithm goes like this:.
+                1+(1+1) + (1+1+1) + (1+1+1+1)
+So the number of itrations will be 1+2+3+4 = 10.
